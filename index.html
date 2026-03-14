@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEVHUB — Corporate Infrastructure for Builders</title>
+    <meta name="description" content="DevHub. 1200+ elite developers. Institutional-grade project incubation.">
+    <!-- Using a clean Inter + System stack for Helvetica Neue feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grain"></div>
+
+    <!-- Scroll spacer -->
+    <div class="scroll-spacer"></div>
+
+    <!-- THE EARTH BACKGROUND (Realistic Rotating Globe) -->
+    <div class="earth-viewport">
+        <div class="earth-glow"></div>
+        <div class="earth-globe"></div>
+        <div class="earth-atmosphere"></div>
+    </div>
+
+    <!-- THE BOARD (Clean distilled view) -->
+    <div class="board-viewport">
+        <div class="board-grid"></div>
+
+        <div class="board" id="board">
+
+            <!-- SVG CONNECTIONS -->
+            <svg class="board-svg" viewBox="0 0 4000 3500">
+                <defs>
+                    <filter id="glow"><feGaussianBlur stdDeviation="3" result="g"/><feComposite in="SourceGraphic" in2="g" operator="over"/></filter>
+                </defs>
+                <path id="line1" class="board-line" d="M2100,800 C2400,800 2600,700 2900,700" data-from=".06" data-to=".18" stroke="#00FFA3"/>
+                <path id="line2" class="board-line" d="M1800,950 C1500,1200 1100,1400 800,1600" data-from=".25" data-to=".38" stroke="#7F5AF0"/>
+                <path id="line3" class="board-line" d="M1100,1750 C1300,1750 1500,1750 1700,1750" data-from=".40" data-to=".48" stroke="#7F5AF0"/>
+                <path id="line4" class="board-line" d="M750,1950 C700,2200 600,2500 500,2700" data-from=".52" data-to=".65" stroke="#FFFFFF"/>
+                <path id="line5" class="board-line" d="M2200,950 C2500,1200 2900,1400 3100,1600" data-from=".72" data-to=".85" stroke="#00FFA3"/>
+                
+                <circle r="4" fill="#00FFA3" filter="url(#glow)" opacity="0" id="dot1"/>
+                <circle r="4" fill="#7F5AF0" filter="url(#glow)" opacity="0" id="dot2"/>
+                <circle r="4" fill="#7F5AF0" filter="url(#glow)" opacity="0" id="dot3"/>
+                <circle r="4" fill="#FFFFFF" filter="url(#glow)" opacity="0" id="dot4"/>
+                <circle r="4" fill="#00FFA3" filter="url(#glow)" opacity="0" id="dot5"/>
+            </svg>
+
+            <!-- NODE: DEVHUB — center -->
+            <div class="board-node" id="nodeDevhub" data-appear="0" style="left:1700px;top:600px">
+                <div class="bn-glow" style="--gc:#00FFA3"></div>
+                <div class="bn-card root">
+                    <div class="bn-dot" style="--dc:#00FFA3"></div>
+                    <h2 class="bn-logo">DEV<span>HUB</span></h2>
+                    <p class="bn-sub">THE INFRASTRUCTURE FOR<br>MODERN BUILDERS</p>
+                    <div class="bn-stats">
+                        <div><strong>1200+</strong>Devs</div>
+                        <div><strong>50+</strong>Projects</div>
+                        <div><strong>15+</strong>Ventures</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NODE: AGENCY — Service Vertical (Bright Green) -->
+            <div class="board-node fly-right" data-appear=".18" data-uni="agency" style="left:2800px;top:500px">
+                <div class="bn-glow" style="--gc:#00FFA3"></div>
+                <div class="bn-card clickable">
+                    <div class="bn-dot" style="--dc:#00FFA3"></div>
+                    <span class="bn-tag" style="--ac:#00FFA3">SERVICE VERTICAL</span>
+                    <h3>DevHub Agency</h3>
+                    <p class="bn-desc">Elite engineering teams for high-growth tech companies. Institutional grade execution.</p>
+                    <div class="bn-pills"><span>Web3</span><span>Infrastructure</span><span>AI</span><span>Growth</span></div>
+                    <span class="bn-enter">EXPLORE VERTICAL →</span>
+                </div>
+            </div>
+
+            <!-- NODE: WTF LABS — Tech/Product (Purple) -->
+            <div class="board-node fly-left" data-appear=".38" data-uni="wtflabs" style="left:400px;top:1400px">
+                <div class="bn-glow" style="--gc:#7F5AF0"></div>
+                <div class="bn-card clickable">
+                    <div class="bn-dot" style="--dc:#7F5AF0"></div>
+                    <span class="bn-tag" style="--ac:#7F5AF0">TECH INCUBATION</span>
+                    <h3>WTF Labs</h3>
+                    <p class="bn-desc">Where aggressive experimentation meets product-market fit. We build the future of software.</p>
+                    <div class="bn-pills"><span>AI R&D</span><span>Core Protocol</span><span>Consumer</span></div>
+                    <span class="bn-enter">EXPLORE LABS →</span>
+                </div>
+            </div>
+
+            <!-- SUB-BLOCKS of WTF Labs -->
+            <div class="board-node fly-right sub-node" data-appear=".48" style="left:1700px;top:1550px">
+                <div class="bn-card mini-grid">
+                    <div class="mini-item"><span style="color:#7F5AF0">001</span><strong>IDEATION</strong><p>Aggressive brainstorming</p></div>
+                    <div class="mini-item"><span style="color:#7F5AF0">002</span><strong>STRESS TEST</strong><p>Rigorous validation</p></div>
+                    <div class="mini-item"><span style="color:#7F5AF0">003</span><strong>BUILD SPRINT</strong><p>Rapid deployment</p></div>
+                    <div class="mini-item"><span style="color:#7F5AF0">004</span><strong>SCALE</strong><p>Global infrastructure</p></div>
+                </div>
+            </div>
+
+            <!-- NODE: 0→1 — Incubator (White) -->
+            <div class="board-node fly-bottom" data-appear=".65" data-uni="zerotoone" style="left:200px;top:2500px">
+                <div class="bn-glow" style="--gc:#FFFFFF"></div>
+                <div class="bn-card clickable">
+                    <div class="bn-dot" style="--dc:#FFFFFF"></div>
+                    <span class="bn-tag" style="--ac:#FFFFFF">ACCELERATOR</span>
+                    <h3>0 → 1</h3>
+                    <p class="bn-desc">Transforming elite talent into startup founders. A structured 12-week intensive program.</p>
+                    <div class="bn-pills"><span>Seed</span><span>Venture</span><span>Founder</span></div>
+                    <span class="bn-enter">VIEW CURRICULUM →</span>
+                </div>
+            </div>
+
+            <!-- NODE: CONCPT — Research (Purple) -->
+            <div class="board-node fly-right" data-appear=".85" data-uni="concpt" style="left:2900px;top:1400px">
+                <div class="bn-glow" style="--gc:#7F5AF0"></div>
+                <div class="bn-card clickable">
+                    <div class="bn-dot" style="--dc:#7F5AF0"></div>
+                    <span class="bn-tag" style="--ac:#7F5AF0">RESEARCH VERTICAL</span>
+                    <h3>CONCPT</h3>
+                    <p class="bn-desc">The theoretical foundation of DevHub. Analyzing the next century of tech infrastructure.</p>
+                    <div class="bn-pills"><span>Whitepapers</span><span>ML</span><span>Encryption</span></div>
+                    <span class="bn-enter">READ RESEARCH →</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- HUD -->
+        <div class="hud">
+            <div class="hud-brand">DEVHUB<span>.WTF</span></div>
+            <div class="hud-scroll" id="hudScroll">MAP INITIALIZED. SCROLL TO EXPLORE.</div>
+            <a href="https://discord.gg/uCsZHNQ6jb" class="hud-join" target="_blank" rel="noopener">JOIN NETWORK</a>
+        </div>
+    </div>
+
+    <!-- ===== WORLDS ===== -->
+    <div class="world" id="world-agency">
+        <div class="world-wipe" style="--wc:#00FFA3"></div>
+        <div class="world-page">
+            <button class="world-back" onclick="closeWorld()">CLOSE VIEW</button>
+            <div class="world-content">
+                <div class="wc-hero"><span class="wc-tag">SERVICE VERTICAL</span><h1>DEV<span style="color:#00FFA3">HUB</span> AGENCY</h1><p>Institutional-grade engineering for tech companies who cannot afford to fail. We provide the talent that drives global platforms.</p></div>
+                <div class="wc-grid">
+                    <div class="wc-item" style="--ac:#00FFA3"><span>01</span><h3>ENGINEERING</h3><p>Full-stack architecture with a focus on performance and security.</p></div>
+                    <div class="wc-item" style="--ac:#00FFA3"><span>02</span><h3>PRODUCT</h3><p>Strategic roadmap execution and user-centric experience design.</p></div>
+                    <div class="wc-item" style="--ac:#00FFA3"><span>03</span><h3>INFRASTRUCTURE</h3><p>Cloud-native scaling and DevOps optimization for zero downtime.</p></div>
+                    <div class="wc-item" style="--ac:#00FFA3"><span>04</span><h3>INTELLIGENCE</h3><p>AI/ML integration that delivers actual business value, not hype.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="world" id="world-wtflabs">
+        <div class="world-wipe" style="--wc:#7F5AF0"></div>
+        <div class="world-page">
+            <button class="world-back" onclick="closeWorld()">CLOSE VIEW</button>
+            <div class="world-content">
+                <div class="wc-hero"><span class="wc-tag">TECH INCUBATION</span><h1><span style="color:#7F5AF0">WTF</span> LABS</h1><p>Our internal experimentation engine. We identify market gaps and fill them with products that redefine categories.</p></div>
+                <div class="wc-grid">
+                    <div class="wc-item" style="--ac:#7F5AF0"><span>01</span><h3>PROTOCOL</h3><p>Developing core primitives for the decentralized web.</p></div>
+                    <div class="wc-item" style="--ac:#7F5AF0"><span>02</span><h3>AI R&D</h3><p>Next-generation large language model applications.</p></div>
+                    <div class="wc-item" style="--ac:#7F5AF0"><span>03</span><h3>CONSUMER</h3><p>High-vibration products for a modern audience.</p></div>
+                    <div class="wc-item" style="--ac:#7F5AF0"><span>04</span><h3>ACCESS</h3><p>Building tools for the next billion users.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="world" id="world-zerotoone">
+        <div class="world-wipe" style="--wc:#FFFFFF"></div>
+        <div class="world-page">
+            <button class="world-back" onclick="closeWorld()">CLOSE VIEW</button>
+            <div class="world-content">
+                <div class="wc-hero"><span class="wc-tag">ACCELERATOR</span><h1>0 <span style="color:#00FFA3">→</span> 1</h1><p>The elite program for builders. We provide the capital, the network, and the infrastructure to launch your venture.</p></div>
+                <div class="wc-grid">
+                    <div class="wc-item" style="--ac:#FFFFFF"><span>PHASE I</span><h3>SELECTION</h3><p>Reviewing top 1% of engineering talent globally.</p></div>
+                    <div class="wc-item" style="--ac:#FFFFFF"><span>PHASE II</span><h3>EXECUTION</h3><p>Intensive building with daily shipments and feedback.</p></div>
+                    <div class="wc-item" style="--ac:#FFFFFF"><span>PHASE III</span><h3>VENTURE</h3><p>Turning code into a sustainable, scalable business.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="world" id="world-concpt">
+        <div class="world-wipe" style="--wc:#7F5AF0"></div>
+        <div class="world-page">
+            <button class="world-back" onclick="closeWorld()">CLOSE VIEW</button>
+            <div class="world-content">
+                <div class="wc-hero"><span class="wc-tag">RESEARCH VERTICAL</span><h1>[ CONCPT ]</h1><p>The research arm of DevHub. We analyze long-term technological trends to ensure our ecosystem remains at the frontier.</p></div>
+                <div class="wc-grid">
+                    <div class="wc-item" style="--ac:#7F5AF0"><span>RES-01</span><h3>ML THEORY</h3><p>Exploration of neural architecture efficiency.</p></div>
+                    <div class="wc-item" style="--ac:#7F5AF0"><span>RES-02</span><h3>ENCRYPTION</h3><p>Next-generation security protocols for global data.</p></div>
+                    <div class="wc-item" style="--ac:#7F5AF0"><span>RES-03</span><h3>DX</h3><p>Optimizing the developer experience for the next decade.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
